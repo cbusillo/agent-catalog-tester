@@ -1,3 +1,1 @@
-Notes for the tester's thread read.
-This line is the one the inline review comment is on.
-The end.
+Notes, with the line this change adds.
